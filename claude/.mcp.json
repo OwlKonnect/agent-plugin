@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "owlkonnect": {
+      "type": "http",
+      "url": "https://mcp.owlkonnect.com/mcp"
+    }
+  }
+}

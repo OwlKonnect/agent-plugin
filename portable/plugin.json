@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "owlkonnect",
+  "version": "1.0.0",
+  "description": "Schedule social posts, check results, and answer comments and Google reviews through your OwlKonnect account.",
+  "author": {
+    "name": "OwlKonnect",
+    "email": "support@owlkonnect.com",
+    "url": "https://owlkonnect.com"
+  },
+  "homepage": "https://owlkonnect.com/mcp",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "scheduling",
+    "content-calendar",
+    "comments",
+    "google-reviews",
+    "analytics"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "owlkonnect": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}

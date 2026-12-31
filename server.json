@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.owlkonnect/mcp",
+  "title": "OwlKonnect",
+  "description": "Schedule social posts, check results, and answer comments and Google reviews.",
+  "version": "1.0.0",
+  "websiteUrl": "https://owlkonnect.com/mcp",
+  "icons": [
+    {
+      "src": "https://owlkonnect.com/assets/owlkonnect-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.owlkonnect.com/mcp"
+    }
+  ]
+}

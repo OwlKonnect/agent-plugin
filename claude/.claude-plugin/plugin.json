@@ -1,0 +1,26 @@
+{
+  "name": "owlkonnect",
+  "displayName": "OwlKonnect",
+  "version": "1.0.0",
+  "description": "Schedule social posts, check results, and answer comments and Google reviews through your OwlKonnect account.",
+  "author": {
+    "name": "OwlKonnect",
+    "email": "support@owlkonnect.com",
+    "url": "https://owlkonnect.com"
+  },
+  "homepage": "https://owlkonnect.com/mcp/claude-code",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "scheduling",
+    "content-calendar",
+    "comments",
+    "google-reviews",
+    "analytics"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://owlkonnect.com/mcp/claude-code",
+  "supportUrl": "https://owlkonnect.com/help",
+  "privacyPolicyUrl": "https://owlkonnect.com/privacy",
+  "termsOfServiceUrl": "https://owlkonnect.com/terms"
+}

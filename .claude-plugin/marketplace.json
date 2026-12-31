@@ -1,0 +1,15 @@
+{
+  "name": "owlkonnect",
+  "owner": {
+    "name": "OwlKonnect",
+    "email": "support@owlkonnect.com"
+  },
+  "plugins": [
+    {
+      "name": "owlkonnect",
+      "source": "./claude",
+      "description": "Schedule social posts, check results, and answer comments and Google reviews through your OwlKonnect account."
+    }
+  ],
+  "description": "The OwlKonnect plugin: plan, schedule and check social media posts."
+}
