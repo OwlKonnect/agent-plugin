@@ -18,7 +18,7 @@
     "google-reviews",
     "analytics"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://owlkonnect.com/mcp/claude-code",
   "supportUrl": "https://owlkonnect.com/help",
   "privacyPolicyUrl": "https://owlkonnect.com/privacy",
